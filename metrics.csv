@@ -1,0 +1,5 @@
+Metric,Value
+Decision Tree Accuracy,0.9853658536585366
+Random Forest Accuracy,0.9853658536585366
+Decision Tree CV,1.0
+Random Forest CV,0.9970731707317073
